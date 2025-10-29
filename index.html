@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Bokamoso Consultants – We Turn Your Side-Hustle Into a Real Company in 3-5 Days</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="South Africa’s friendliest online business-registration company. CK, SARS, CIDB, B-BBEE, logos, websites – all online, 3-5 day delivery, money-back guarantee.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--white:#ffffff; --black:#111111; --red:#e60000; --radius:12px; --max-width:1200px;}
+    *{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{font-family:'Inter',sans-serif;color:var(--black);background:var(--white);line-height:1.7;}
+    .container{width:90%;max-width:var(--max-width);margin:auto;}
+    a{text-decoration:none;color:var(--black);}
+    img{max-width:100%;}
+    /* ---------- NAV ---------- */
+    .navbar{background:var(--black);color:var(--white);position:sticky;top:0;z-index:999;}
+    .nav-wrapper{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;}
+    .logo{font-size:1.5rem;font-weight:800;color:var(--white);}
+    .nav-links{display:flex;gap:1.5rem;list-style:none;}
+    .nav-links a{color:var(--white);font-weight:600;transition:.3s;}
+    .nav-links a:hover{color:var(--red);}
+    /* ---------- HERO ---------- */
+    .hero{background:var(--red);color:var(--white);padding:5rem 0;text-align:center;position:relative;overflow:hidden;}
+    .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);margin-bottom:1rem;letter-spacing:-.5px;}
+    .hero p{font-size:1.1rem;margin-bottom:2.5rem;max-width:700px;margin-left:auto;margin-right:auto;}
+    .btn{background:var(--black);color:var(--white);padding:.8rem 1.8rem;border-radius:var(--radius);font-weight:600;display:inline-block;transition:.3s;}
+    .btn:hover{transform:translateY(-3px);}
+    .whatsapp-btn{background:var(--white);color:var(--red);margin-left:1rem;}
+    /* ---------- SECTIONS ---------- */
+    .section{padding:4rem 0;}
+    .center{text-align:center;}
+    .grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+    .card{background:var(--white);border:2px solid var(--black);border-radius:var(--radius);padding:2rem;text-align:center;transition:.3s;}
+    .card:hover{transform:translateY(-5px);border-color:var(--red);}
+    .card h3{color:var(--red);margin-bottom:.5rem;font-size:1.3rem;}
+    .price{font-weight:800;font-size:1.4rem;color:var(--black);margin:.5rem 0 1rem;}
+    /* ---------- LONG CONTENT ---------- */
+    .long-text{max-width:800px;margin:auto;font-size:1.05rem;}
+    .long-text h2{color:var(--red);margin:2rem 0 1rem;}
+    .long-text ul{margin-left:1.5rem;}
+    /* ---------- TESTIMONIALS ---------- */
+    .testimonials{background:#fafafa;}
+    .testimony-slider{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:2rem;padding-bottom:1rem;}
+    .testimony{flex:0 0 320px;background:var(--white);border:1px solid #ddd;border-radius:var(--radius);padding:1.8rem;scroll-snap-align:start;}
+    .testimony h4{margin-bottom:.5rem;color:var(--red);}
+    /* ---------- CTA BAND ---------- */
+    .cta-band{background:var(--black);color:var(--white);padding:3rem 0;text-align:center;}
+    .cta-band h2{margin-bottom:1rem;}
+    /* ---------- FOOTER ---------- */
+    .footer{background:var(--black);color:var(--white);padding:2rem 0;text-align:center;font-size:.9rem;}
+    .footer a{color:var(--white);}
+  </style>
+</head>
+
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">Bokamoso Consultants</a>
+      <ul class="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart <span class="cart-badge"></span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container">
+      <h1>We turn your side-hustle into a <span style="background:var(--white);color:var(--red);padding:0 .5rem;border-radius:6px;">real company</span> in 3-5 days</h1>
+      <p>No queues, no jargon, no surprises. Just friendly humans who handle CK, SARS, CIDB, B-BBEE, logos & websites while you sip coffee.</p>
+      <a href="#packages" class="btn">See packages</a>
+      <a href="https://wa.me/27767910734" class="btn whatsapp-btn">WhatsApp us</a>
+    </div>
+  </section>
+
+  <!-- ================= WHY WE EXIST ================= -->
+  <section class="section center">
+    <div class="container">
+      <h2>Why we’re South Africa’s friendliest online company</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>We speak human</h3>
+          <p>“What’s a CK2?” – we’ll explain it like you’re five, then do it for you.</p>
+        </div>
+        <div class="card">
+          <h3>We’re crazy-fast</h3>
+          <p>3-5 day delivery or your money back. No excuses, no delays.</p>
+        </div>
+        <div class="card">
+          <h3>We’re budget-friendly</h3>
+          <p>Transparent prices. Students, side-hustlers and stokvels all welcome.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PACKAGES ================= -->
+  <section id="packages" class="section center">
+    <div class="container">
+      <h2>Pick your launch package</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Start-Up Combo</h3>
+          <p>CK Registration<br>Tax Clearance Pin<br>B-BBEE Certificate</p>
+          <div class="price">R950</div>
+          <a href="services.html" class="btn">Choose</a>
+        </div>
+        <div class="card">
+          <h3>Construction Ready</h3>
+          <p>CIDB Grade 1<br>Tax Clearance<br>Safety File</p>
+          <div class="price">R2 000</div>
+          <a href="services.html" class="btn">Choose</a>
+        </div>
+        <div class="card">
+          <h3>Brand & Web</h3>
+          <p>Logo Design<br>Business Profile<br>5-Page Website (.co.za)</p>
+          <div class="price">R1 280</div>
+          <a href="services.html" class="btn">Choose</a>
+        </div>
+      </div>
+      <p style="margin-top:2rem;">Need something else? <a href="services.html">View all services</a></p>
+    </div>
+  </section>
+
+  <!-- ================= DEEP DIVE ================= -->
+  <section class="section">
+    <div class="container long-text">
+      <h2>Still scrolling? Let’s tell you everything.</h2>
+      <p>
+        Starting a business in South Africa feels like trying to bake a cake while someone keeps adding new ingredients.
+        CIPC wants forms, SARS wants pins, CIDB wants grades, the bank wants clearance, tenders want B-BBEE, investors want forecasts, your mom wants proof you’re not wasting her retirement.
+        We get it – we’ve been there.
+      </p>
+      <p>
+        That’s why Bokamoso Consultants exists. We’re a 100% online, proudly South-African team that lives and breathes paperwork so you don’t have to.
+        Our day starts when you hit “Add to cart” and ends when you receive the e-mail that says “Congratulations, your company is registered and compliant.”
+        In between we drink too much coffee, laugh at our own jokes, and fight government websites on your behalf.
+      </p>
+      <h2>What “3-5 days” really means</h2>
+      <ul>
+        <li><strong>Day 1:</strong> We receive your payment and documents (uploaded in 2 minutes).</li>
+        <li><strong>Day 2:</strong> We battle CIPC, SARS, CIDB, CSD and whoever else needs forms.</li>
+        <li><strong>Day 3:</strong> We quality-check every document, create your share certificates, logos, safety files – whatever you ordered.</li>
+        <li><strong>Day 4:</strong> We e-mail you the complete digital folder + originals where applicable.</li>
+        <li><strong>Day 5:</strong> We follow up to make sure you’re happy. If you’re not, we fix it or refund you. No small print.</li>
+      </ul>
+      <h2>Who we help (spoiler: everyone)</h2>
+      <ul>
+        <li>Students who want to formalise their side-hustle.</li>
+        <li>Moms selling atchar who need a logo and a bank account.</li>
+        <li>Construction guys who need CIDB to win tenders.</li>
+        <li>Tech bros who need a slick website to impress investors.</li>
+        <li>Stokvels turning into cooperatives.</li>
+        <li>Foreign nationals who want to trade legally in SA.</li>
+      </ul>
+      <h2>Money-back guarantee (yes, really)</h2>
+      <p>
+        If we miss our 5-day deadline without communicating, you get 100% of your money back and you keep whatever we’ve done so far.
+        We can offer this because we rarely miss deadlines – and when we do, it’s usually because Home Affairs is offline, not us.
+      </p>
+      <h2>Loyalty perks you didn’t expect</h2>
+      <ul>
+        <li>Free annual-reminder service – we ping you when CIPC returns are due.</li>
+        <li>Free WhatsApp support for life – ask us anything, anytime.</li>
+        <li>Discounted upgrades – need a higher CIDB grade later? We’ll slice off 10%.</li>
+        <li>Random voice-notes of encouragement – because entrepreneurship is hard.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section testimonials">
+    <div class="container">
+      <h2 class="center">Real smiles from real clients</h2>
+      <div class="testimony-slider">
+        <div class="testimony">
+          <h4>EX Marketing</h4>
+          <p>“CK, B-BBEE and tax clearance in 4 days – now we qualify for big tenders. These guys are legends!”</p>
+        </div>
+        <div class="testimony">
+          <h4>Zoe Bakery</h4>
+          <p>“From home kitchen to compliant supplier in 5 days. Today we stock big supermarkets.”</p>
+        </div>
+        <div class="testimony">
+          <h4>Mahlangu Construction</h4>
+          <p>“CIDB grading looked impossible. Bokamoso delivered in 5 days – we won the project.”</p>
+        </div>
+        <div class="testimony">
+          <h4>Friendly Braii</h4>
+          <p>“We only had an idea. They handled everything – today we have two branches.”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready to level-up?</h2>
+      <p>Delivery in 3-5 days or your money back. No cap.</p>
+      <a href="services.html" class="btn">Browse services</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Bokamoso Consultants – South Africa’s friendliest online company.</p>
+    </div>
+  </footer>
+
+  <script>
+    // cart badge
+    const CART_KEY = 'bc_cart';
+    window.bcCart = {
+      get: ()=> JSON.parse(localStorage.getItem(CART_KEY)||'[]'),
+      updateBadge(){
+        const total = this.get().reduce((s,i)=>s+i.qty,0);
+        document.querySelectorAll('.cart-badge').forEach(b=>b.textContent=total||'');
+      }
+    };
+    document.addEventListener('DOMContentLoaded',()=>bcCart.updateBadge());
+    // year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

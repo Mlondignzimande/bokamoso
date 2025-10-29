@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Your Cart – Bokamoso Consultants | Pay Access Bank 81594381438</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review your services, pay online into Access Bank Acc 81594381438 Branch 418108, upload proof, get delivery in 3-5 days.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--white:#ffffff; --black:#111111; --red:#e60000; --radius:12px; --max-width:800px;}
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Inter',sans-serif;color:var(--black);background:var(--white);line-height:1.7;}
+    .container{width:90%;max-width:var(--max-width);margin:auto;}
+    a{text-decoration:none;color:var(--black);}
+    /* ---------- NAV ---------- */
+    .navbar{background:var(--black);color:var(--white);position:sticky;top:0;z-index:999;}
+    .nav-wrapper{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;}
+    .logo{font-size:1.5rem;font-weight:800;color:var(--white);}
+    .nav-links{display:flex;gap:1.5rem;list-style:none;}
+    .nav-links a{color:var(--white);font-weight:600;transition:.3s;}
+    .nav-links a:hover{color:var(--red);}
+    /* ---------- HERO ---------- */
+    .hero{background:var(--red);color:var(--white);padding:3rem 0;text-align:center;}
+    .hero h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:1rem;}
+    .hero p{font-size:1.1rem;margin-bottom:2rem;}
+    .btn{background:var(--black);color:var(--white);padding:.8rem 1.8rem;border-radius:var(--radius);font-weight:600;display:inline-block;transition:.3s;}
+    .btn:hover{transform:translateY(-3px);}
+    /* ---------- CART TABLE ---------- */
+    .cart-section{padding:3rem 0;}
+    table{width:100%;border-collapse:collapse;margin-bottom:1.5rem;}
+    th,td{padding:.75rem;border-bottom:1px solid #ddd;text-align:left;}
+    th{background:var(--black);color:var(--white);}
+    input[type=number]{width:60px;padding:.4rem;text-align:center;}
+    .remove-btn{background:none;border:none;color:var(--red);font-size:1.4rem;cursor:pointer;}
+    .total-box{text-align:right;font-size:1.5rem;font-weight:800;margin-bottom:2rem;}
+    /* ---------- PAYMENT BOX ---------- */
+    .payment-box{background:#fafafa;border:2px solid var(--black);border-radius:var(--radius);padding:2rem;margin-bottom:2rem;}
+    .payment-box h3{color:var(--red);margin-bottom:1rem;}
+    .bank-line{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid #ddd;}
+    .bank-line:last-child{border-bottom:none;font-weight:800;}
+    /* ---------- PROOF FORM ---------- */
+    .proof-form{background:var(--white);border:2px solid var(--black);border-radius:var(--radius);padding:2rem;}
+    .proof-form h3{color:var(--red);margin-bottom:1rem;}
+    form{display:flex;flex-direction:column;gap:.75rem;}
+    input,textarea,select{width:100%;padding:.6rem .8rem;border:1px solid #ccc;border-radius:var(--radius);font-size:.95rem;}
+    input[type=file]{padding:.3rem;}
+    input[type=submit]{background:var(--black);color:var(--white);border:none;font-weight:600;cursor:pointer;transition:.3s;}
+    input[type=submit]:hover{background:var(--red);}
+    label{font-weight:600;margin-top:.25rem;}
+    .tiny{font-size:.8rem;color:#555;}
+    /* ---------- FOOTER ---------- */
+    .footer{background:var(--black);color:var(--white);padding:2rem 0;text-align:center;font-size:.9rem;}
+    .footer a{color:var(--white);}
+  </style>
+</head>
+
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">BOKAMOSO Consultants</a>
+      <ul class="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart <span class="cart-badge"></span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container">
+      <h1>Almost there! Pay online and upload proof</h1>
+      <p>Transfer the total amount into our Access Bank account, then upload proof. We’ll start your paperwork the same day.</p>
+      <a href="#payment" class="btn">Jump to payment</a>
+    </div>
+  </section>
+
+  <!-- ================= CART SECTION ================= -->
+  <section class="cart-section">
+    <div class="container">
+      <div id="cart-contents"></div>
+    </div>
+  </section>
+
+  <!-- ================= PAYMENT INSTRUCTIONS ================= -->
+  <section id="payment" class="section">
+    <div class="container">
+      <div class="payment-box">
+        <h3>🎯 Pay exactly this amount</h3>
+        <div class="bank-line"><span>Bank:</span><span>Access Bank (South Africa)</span></div>
+        <div class="bank-line"><span>Account Name:</span><span>BOKAMOSO CONSULTANTS</span></div>
+        <div class="bank-line"><span>Account Number:</span><span>81594381438</span></div>
+        <div class="bank-line"><span>Branch Code:</span><span>418108</span></div>
+        <div class="bank-line"><span>Reference:</span><span>Use your <strong>cell-phone number</strong></span></div>
+        <div class="bank-line"><span>Amount:</span><span id="bankAmount" style="color:var(--red);">R0</span></div>
+      </div>
+
+      <div class="proof-form">
+        <h3>📤 Upload proof of payment</h3>
+        <p class="tiny">Photo, PDF or screenshot – max 5 MB. We auto-forward to WhatsApp & e-mail.</p>
+        <!-- Netlify-form (works instantly on Afrihost + Netlify DNS) -->
+        <form name="payment-proof" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" action="/thank-you.html">
+          <input type="hidden" name="bot-field">
+          <input type="hidden" name="order-summary" id="orderSummary">
+          <label>Name *</label>
+          <input type="text" name="name" placeholder="Your full name" required>
+          <label>Cell phone *</label>
+          <input type="tel" name="phone" placeholder="081 234 5678" required>
+          <label>Email *</label>
+          <input type="email" name="email" placeholder="you@example.com" required>
+          <label>Proof of payment *</label>
+          <input type="file" name="proof" accept="image/*,.pdf" required>
+          <label>Message (optional)</label>
+          <textarea name="message" rows="3" placeholder="Any special instructions…"></textarea>
+          <input type="submit" value="Send proof & complete order">
+        </form>
+        <!-- Fallback: if you DON’T use Netlify, replace action with https://formspree.io/f/your-form-id -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LONG COPY ================= -->
+  <section class="section" style="background:#fafafa;">
+    <div class="container" style="max-width:800px;font-size:1.05rem;">
+      <h2 style="color:var(--red);">Still scrolling? Let’s give you the full picture.</h2>
+      <p>
+        We <strong>only</strong> accept payment into our <strong>Access Bank account</strong> (details above).
+        Why? Because it’s fast, traceable and keeps our fees low – no card-gateway percentages, no hidden charges.
+        Real money lands in a real South-African bank and we can instantly see it.
+      </p>
+      <h2>How to pay (step-by-step for every bank)</h2>
+      <ol>
+        <li>Open your banking app or dial *120*001#.</li>
+        <li>Choose “Send money” or “Pay beneficiary”.</li>
+        <li>Enter our account number: <strong>81594381438</strong></li>
+        <li>Enter branch code: <strong>418108</strong> (Access Bank).</li>
+        <li>Enter the <strong>exact amount</strong> shown above.</li>
+        <li>Use your <strong>cell-phone number</strong> as the reference (so we know it’s you).</li>
+        <li>Complete the payment and take a <strong>screenshot</strong> or photo of the confirmation.</li>
+        <li>Upload the proof using the form above – we receive it instantly.</li>
+      </ol>
+      <h2>What happens after you upload proof?</h2>
+      <ul>
+        <li><strong>Under 5 minutes:</strong> We acknowledge receipt on WhatsApp.</li>
+        <li><strong>Under 30 minutes:</strong> We verify the amount and reference.</li>
+        <li><strong>Same day:</strong> We start your paperwork and add you to our delivery queue.</li>
+        <li><strong>Day 3-5:</strong> We e-mail / WhatsApp your completed documents.</li>
+        <li><strong>Forever:</strong> You enjoy free WhatsApp support for life.</li>
+      </ul>
+      <h2>Lost? Confused? Stuck? We’re right here.</h2>
+      <p>
+        If the form misbehaves, if your bank app freezes, if you accidentally paid R10 too much – <strong>message us</strong>.
+        We’ll sort it out while you make coffee.
+      </p>
+      <h2>Random facts that make us smile</h2>
+      <ul>
+        <li>We’ve received proof in every format: SMS screenshot, photo of a photo, even a fax (yes, really).</li>
+        <li>Our fastest verification was 47 seconds – thank you, Instant EFT.</li>
+        <li>We once received payment from a taxi passenger using mobile data – we verified before the robot turned green.</li>
+        <li>We auto-forward every proof to both WhatsApp and e-mail – double safety.</li>
+        <li>We still get excited every time we see “Payment received” – it means another dream is launching.</li>
+      </ul>
+      <h2>Ready to complete your order?</h2>
+      <p>Hit the buttons above, upload your proof, and let’s make your company official.</p>
+    </div>
+  </section>
+
+  <!-- ================= CTA BAND ================= -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready to level-up?</h2>
+      <p>Pay online, upload proof, get delivery in 3-5 days. Money-back guarantee.</p>
+      <a href="services.html" class="btn">Browse more services</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Bokamoso Consultants – South Africa’s friendliest online company.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Shared cart logic
+    const CART_KEY = 'bc_cart';
+    window.bcCart = {
+      get: ()=> JSON.parse(localStorage.getItem(CART_KEY)||'[]'),
+      set: (arr)=> localStorage.setItem(CART_KEY,JSON.stringify(arr)),
+      remove(id){
+        let items = this.get().filter(i=>i.id!==id);
+        this.set(items);
+        this.render();
+        this.updateBadge();
+      },
+      changeQty(id,qty){
+        let items = this.get();
+        const item = items.find(i=>i.id===id);
+        if(item){
+          item.qty = Math.max(1,parseInt(qty)||1);
+          this.set(items);
+          this.render();
+          this.updateBadge();
+        }
+      },
+      getTotal(){
+        return this.get().reduce((s,i)=>s+(i.price*i.qty),0);
+      },
+      render(){
+        const cont = document.getElementById('cart-contents');
+        const items = this.get();
+        if(items.length===0){
+          cont.innerHTML='<div class="empty-msg">Your cart is empty. <a href="services.html">Browse services</a></div>';
+          document.getElementById('bankAmount').textContent='R0';
+          document.getElementById('orderSummary').value='Empty cart';
+          return;
+        }
+        let html=`
+          <table>
+            <thead><tr><th>Service</th><th>Price</th><th>Qty</th><th>Subtotal</th><th></th></tr></thead>
+            <tbody>`;
+        let summary='';
+        items.forEach(i=>{
+          html+=`
+            <tr>
+              <td>${i.name}</td>
+              <td>R${i.price}</td>
+              <td><input type="number" min="1" value="${i.qty}" onchange="bcCart.changeQty('${i.id}',this.value)"></td>
+              <td>R${i.price*i.qty}</td>
+              <td><button class="remove-btn" onclick="bcCart.remove('${i.id}')">&times;</button></td>
+            </tr>`;
+          summary+=`${i.qty} x ${i.name} (R${i.price}) = R${i.price*i.qty}\n`;
+        });
+        html+=`</tbody></table>
+          <div class="total-box">Total: R${this.getTotal()}</div>`;
+        cont.innerHTML = html;
+        document.getElementById('bankAmount').textContent='R'+this.getTotal();
+        document.getElementById('orderSummary').value=summary.trim();
+      }
+    };
+
+    // Initial render
+    document.addEventListener('DOMContentLoaded',()=>{
+      bcCart.render();
+      bcCart.updateBadge();
+    });
+
+    // year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

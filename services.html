@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>All Services – Bokamoso Consultants | Register & Comply Online in 3-5 Days</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Every business-registration service you need in one friendly South-African online shop. CK, SARS, CIDB, B-BBEE, logos, websites – add to cart, pay securely, delivered in 3-5 days.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--white:#ffffff; --black:#111111; --red:#e60000; --radius:12px; --max-width:1200px;}
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Inter',sans-serif;color:var(--black);background:var(--white);line-height:1.7;}
+    .container{width:90%;max-width:var(--max-width);margin:auto;}
+    a{text-decoration:none;color:var(--black);}
+    /* ---------- NAV ---------- */
+    .navbar{background:var(--black);color:var(--white);position:sticky;top:0;z-index:999;}
+    .nav-wrapper{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;}
+    .logo{font-size:1.5rem;font-weight:800;color:var(--white);}
+    .nav-links{display:flex;gap:1.5rem;list-style:none;}
+    .nav-links a{color:var(--white);font-weight:600;transition:.3s;}
+    .nav-links a:hover{color:var(--red);}
+    /* ---------- HERO ---------- */
+    .hero{background:var(--red);color:var(--white);padding:4rem 0;text-align:center;}
+    .hero h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:1rem;}
+    .hero p{font-size:1.1rem;margin-bottom:2rem;max-width:700px;margin-left:auto;margin-right:auto;}
+    .btn{background:var(--black);color:var(--white);padding:.8rem 1.8rem;border-radius:var(--radius);font-weight:600;display:inline-block;transition:.3s;}
+    .btn:hover{transform:translateY(-3px);}
+    /* ---------- SEARCH / FILTER ---------- */
+    .filter-bar{padding:2rem 0;display:flex;justify-content:center;}
+    .filter-bar input{width:100%;max-width:600px;padding:.8rem 1.2rem;border:2px solid var(--black);border-radius:var(--radius);font-size:1rem;}
+    /* ---------- SERVICES GRID ---------- */
+    .services{padding:2rem 0 4rem;}
+    .service-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+    .service-card{background:var(--white);border:2px solid var(--black);border-radius:var(--radius);padding:2rem;display:flex;flex-direction:column;transition:.3s;}
+    .service-card:hover{transform:translateY(-5px);border-color:var(--red);}
+    .service-card h3{color:var(--red);margin-bottom:.5rem;font-size:1.3rem;}
+    .service-card p{flex:1;margin-bottom:1rem;font-size:1rem;color:#555;}
+    .service-card .price{font-weight:800;font-size:1.4rem;color:var(--black);margin-bottom:1rem;}
+    .add-btn{width:100%;background:var(--black);color:var(--white);border:none;padding:.7rem;border-radius:var(--radius);font-weight:600;cursor:pointer;transition:.3s;}
+    .add-btn:hover{background:var(--red);}
+    /* ---------- LONG COPY ---------- */
+    .long-copy{max-width:800px;margin:auto;font-size:1.05rem;padding:0 1rem;}
+    .long-copy h2{color:var(--red);margin:2rem 0 1rem;}
+    .long-copy ul{margin-left:1.5rem;}
+    /* ---------- FOOTER ---------- */
+    .footer{background:var(--black);color:var(--white);padding:2rem 0;text-align:center;font-size:.9rem;}
+    .footer a{color:var(--white);}
+  </style>
+</head>
+
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">Bokamoso Consultants</a>
+      <ul class="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart <span class="cart-badge"></span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container">
+      <h1>Every service you need to start, comply & grow – all online, all in one cart</h1>
+      <p>Pick what you need, pay securely, get everything delivered in 3-5 days. No queues, no jargon, no surprises.</p>
+      <a href="#services" class="btn">Browse services</a>
+    </div>
+  </section>
+
+  <!-- ================= SEARCH BAR ================= -->
+  <section class="filter-bar">
+    <input type="search" id="searchInput" placeholder="Search services… (e.g. CK, tax, CIDB, logo)">
+  </section>
+
+  <!-- ================= SERVICES GRID ================= -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="service-grid" id="serviceGrid">
+        <!-- JavaScript populates cards -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEEP COPY ================= -->
+  <section class="section long-copy">
+    <h2>Still reading? Awesome – let’s give you the full picture.</h2>
+    <p>
+      Starting a business in South Africa is like trying to complete a 1 000-piece puzzle while blindfolded.
+      CIPC wants forms, SARS wants pins, CIDB wants grades, the bank wants clearance, tenders want B-BBEE, investors want forecasts, your mom wants proof you’re not wasting her retirement.
+      We get it – we’ve been there.
+    </p>
+    <p>
+      That’s why Bokamoso Consultants exists. We’re a 100% online, proudly South-African team that lives and breathes paperwork so you don’t have to.
+      Our day starts when you hit “Add to cart” and ends when you receive the e-mail that says “Congratulations, your company is registered and compliant.”
+      In between we drink too much coffee, laugh at our own jokes, and fight government websites on your behalf.
+    </p>
+    <h2>What “3-5 days” really means</h2>
+    <ul>
+      <li><strong>Day 1:</strong> We receive your payment and documents (uploaded in 2 minutes).</li>
+      <li><strong>Day 2:</strong> We battle CIPC, SARS, CIDB, CSD and whoever else needs forms.</li>
+      <li><strong>Day 3:</strong> We quality-check every document, create your share certificates, logos, safety files – whatever you ordered.</li>
+      <li><strong>Day 4:</strong> We e-mail you the complete digital folder + originals where applicable.</li>
+      <li><strong>Day 5:</strong> We follow up to make sure you’re happy. If you’re not, we fix it or refund you. No small print.</li>
+    </ul>
+    <h2>Who we help (spoiler: everyone)</h2>
+    <ul>
+      <li>Students who want to formalise their side-hustle.</li>
+      <li>Moms selling atchar who need a logo and a bank account.</li>
+      <li>Construction guys who need CIDB to win tenders.</li>
+      <li>Tech bros who need a slick website to impress investors.</li>
+      <li>Stokvels turning into cooperatives.</li>
+      <li>Foreign nationals who want to trade legally in SA.</li>
+    </ul>
+    <h2>Money-back guarantee (yes, really)</h2>
+    <p>
+      If we miss our 5-day deadline without communicating, you get 100% of your money back and you keep whatever we’ve done so far.
+      We can offer this because we rarely miss deadlines – and when we do, it’s usually because Home Affairs is offline, not us.
+    </p>
+    <h2>Loyalty perks you didn’t expect</h2>
+    <ul>
+      <li>Free annual-reminder service – we ping you when CIPC returns are due.</li>
+      <li>Free WhatsApp support for life – ask us anything, anytime.</li>
+      <li>Discounted upgrades – need a higher CIDB grade later? We’ll slice off 10%.</li>
+      <li>Random voice-notes of encouragement – because entrepreneurship is hard.</li>
+    </ul>
+    <h2>Still not sure? Read the reviews below – they’re real, we promise.</h2>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section testimonials">
+    <div class="container">
+      <h2 class="center">Real smiles from real clients</h2>
+      <div class="testimony-slider">
+        <div class="testimony">
+          <h4>EX Marketing</h4>
+          <p>“CK, B-BBEE and tax clearance in 4 days – now we qualify for big tenders. These guys are legends!”</p>
+        </div>
+        <div class="testimony">
+          <h4>Zoe Bakery</h4>
+          <p>“From home kitchen to compliant supplier in 5 days. Today we stock big supermarkets.”</p>
+        </div>
+        <div class="testimony">
+          <h4>Mahlangu Construction</h4>
+          <p>“CIDB grading looked impossible. Bokamoso delivered in 5 days – we won the project.”</p>
+        </div>
+        <div class="testimony">
+          <h4>Friendly Braii</h4>
+          <p>“We only had an idea. They handled everything – today we have two branches.”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready to level-up?</h2>
+      <p>Delivery in 3-5 days or your money back. No cap.</p>
+      <a href="services.html" class="btn">Browse services</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Bokamoso Consultants – South Africa’s friendliest online company.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Shared cart logic
+    const CART_KEY = 'bc_cart';
+    window.bcCart = {
+      get: ()=> JSON.parse(localStorage.getItem(CART_KEY)||'[]'),
+      set: (arr)=> localStorage.setItem(CART_KEY,JSON.stringify(arr)),
+      add(id,name,price){
+        const items = this.get();
+        const found = items.find(i=>i.id===id);
+        if(found) found.qty += 1; else items.push({id,name,price,qty:1});
+        this.set(items);
+        this.updateBadge();
+        // mini feedback
+        const btn = document.querySelector(`button[data-id="${id}"]`);
+        if(btn){ btn.textContent='Added ✓'; setTimeout(()=>btn.textContent='Add to cart',1000);}
+      },
+      updateBadge(){
+        const total = this.get().reduce((s,i)=>s+i.qty,0);
+        document.querySelectorAll('.cart-badge').forEach(b=>b.textContent=total||'');
+      }
+    };
+    document.addEventListener('DOMContentLoaded',()=>bcCart.updateBadge());
+
+    // Live search
+    document.getElementById('searchInput').addEventListener('input',e=>{
+      const val = e.target.value.toLowerCase();
+      const filtered = services.filter(s=>s.name.toLowerCase().includes(val)||s.desc.toLowerCase().includes(val));
+      render(filtered);
+    });
+
+    // Services data (from your poster + extras)
+    const services = [
+      {id:'bizplan',name:'Business Plan',price:550,desc:'Bank-ready 5-year financial forecast + market research. Perfect for funding applications.'},
+      {id:'proposal',name:'Business Proposal',price:300,desc:'Professional proposal for tenders or investors. We write it, you win it.'},
+      {id:'formfill',name:'Form Filling',price:300,desc:'We complete any government or bank forms for you. No mistakes, no stress.'},
+      {id:'ck',name:'CK Registration',price:450,desc:'Official company registration at CIPC + name reservation. The legal birth of your business.'},
+      {id:'npo',name:'NPO Registration',price:500,desc:'Register your non-profit organisation & get NPO certificate. Open those donor doors.'},
+      {id:'trademark',name:'Trademark',price:900,desc:'Register your brand name/logo at CIPC (IP protection). Stop copy-cats cold.'},
+      {id:'bee',name:'B-BBEE Certificate (EME)',price:150,desc:'Sworn affidavit for Exempted Micro Enterprise. Tender-ready in 24 hours.'},
+      {id:'tax',name:'Tax Clearance Pin',price:350,desc:'Valid 12-month SARS tax-clearance certificate. Banks and tenders love this.'},
+      {id:'csd',name:'CSD Registration',price:250,desc:'Central Supplier Database profile – mandatory for government tenders.'},
+      {id:'cidb',name:'CIDB Registration (grade 1)',price:850,desc:'Construction Industry Database registration + activation. Build legally, win tenders.'},
+      {id:'share',name:'Share Certificate',price:250,desc:'Professional share certificate for your company. Looks legit, because it is.'},
+      {id:'letterhead',name:'Letterhead Design',price:250,desc:'Print-ready digital letterhead. First impressions matter.'},
+      {id:'card',name:'Business Card Design',price:250,desc:'Double-sided design + print-ready files. Hand them out like confetti.'},
+      {id:'flyer',name:'Poster/Flyer Design',price:250,desc:'Eye-catching promo flyer or poster. Facebook ads are overrated.'},
+      {id:'profile',name:'Business Profile',name:'Business Profile',price:300,desc:'Corporate profile for tenders & investors. Makes you look like a boss.'},
+      {id:'logo',name:'Logo Design',price:300,desc:'3 concepts + high-res files (PNG, JPG, PDF). Your brand’s new face.'},
+      {id:'web',name:'Website (.co.za)',price:750,desc:'5-page responsive site + 1-year domain + hosting. Google will finally find you.'},
+      {id:'email',name:'Email (.co.za)',price:280,desc:'5 professional e-mail addresses. No more “@gmail.com” embarrassment.'},
+      {id:'safety',name:'Safety File',price:1200,desc:'OHS Act compliance file for construction sites. Keep the inspector happy.'},
+      {id:'annual',name:'CIPC Annual Returns',price:300,desc:'Per year – keeps your company in good standing. Avoid deregistration.'},
+      {id:'beneficial',name:'Beneficial Ownership',price:300,desc:'Register beneficial owner at CIPC. New law, sorted.'},
+      {id:'director',name:'Director Update',price:300,desc:'Add/remove directors or amend details. Life happens, we update.'}
+    ];
+
+    // Render grid
+    const grid = document.getElementById('serviceGrid');
+    function render(list){
+      grid.innerHTML='';
+      list.forEach(s=>{
+        const card = document.createElement('div');
+        card.className='service-card';
+        card.innerHTML=`
+          <h3>${s.name}</h3>
+          <p>${s.desc}</p>
+          <div class="price">R${s.price}</div>
+          <button class="add-btn" data-id="${s.id}" onclick="bcCart.add('${s.id}','${s.name}',${s.price})">Add to cart</button>
+        `;
+        grid.appendChild(card);
+      });
+    }
+    render(services);
+
+    // auto year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact Us – Bokamoso Consultants | 076 791 0734</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="South Africa’s friendliest online business-registration company. WhatsApp, call or e-mail us for a free quote. Delivery in 3-5 days.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--white:#ffffff; --black:#111111; --red:#e60000; --radius:12px; --max-width:800px;}
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Inter',sans-serif;color:var(--black);background:var(--white);line-height:1.7;}
+    .container{width:90%;max-width:var(--max-width);margin:auto;}
+    a{text-decoration:none;color:var(--black);}
+    /* ---------- NAV ---------- */
+    .navbar{background:var(--black);color:var(--white);position:sticky;top:0;z-index:999;}
+    .nav-wrapper{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;}
+    .logo{font-size:1.5rem;font-weight:800;color:var(--white);}
+    .nav-links{display:flex;gap:1.5rem;list-style:none;}
+    .nav-links a{color:var(--white);font-weight:600;transition:.3s;}
+    .nav-links a:hover{color:var(--red);}
+    /* ---------- HERO ---------- */
+    .hero{background:var(--red);color:var(--white);padding:4rem 0;text-align:center;}
+    .hero h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:1rem;}
+    .hero p{font-size:1.1rem;margin-bottom:2rem;}
+    .btn{background:var(--black);color:var(--white);padding:.8rem 1.8rem;border-radius:var(--radius);font-weight:600;display:inline-block;transition:.3s;}
+    .btn:hover{transform:translateY(-3px);}
+    .whatsapp-btn{background:var(--white);color:var(--red);margin-left:1rem;}
+    /* ---------- CONTACT GRID ---------- */
+    .contact-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));padding:3rem 0;}
+    .contact-card{background:#fafafa;border:1px solid #ddd;border-radius:var(--radius);padding:2rem;}
+    .contact-card h2{color:var(--red);margin-bottom:1rem;}
+    .contact-card a{color:var(--black);font-weight:600;}
+    .contact-card a:hover{color:var(--red);}
+    .cta-btn{display:inline-block;background:var(--red);color:var(--white);padding:.6rem 1.2rem;border-radius:var(--radius);margin:.25rem 0;font-weight:600;}
+    /* ---------- FORM ---------- */
+    form{display:flex;flex-direction:column;gap:.75rem;}
+    input,textarea,select{width:100%;padding:.6rem .8rem;border:1px solid #ccc;border-radius:var(--radius);font-size:.95rem;}
+    input[type=submit]{background:var(--black);color:var(--white);border:none;font-weight:600;cursor:pointer;transition:.3s;}
+    input[type=submit]:hover{opacity:.8;}
+    label{font-weight:600;margin-top:.25rem;}
+    /* ---------- LONG COPY ---------- */
+    .long-copy{max-width:800px;margin:auto;font-size:1.05rem;padding:0 1rem;}
+    .long-copy h2{color:var(--red);margin:2rem 0 1rem;}
+    .long-copy ul{margin-left:1.5rem;}
+    /* ---------- FOOTER ---------- */
+    .footer{background:var(--black);color:var(--white);padding:2rem 0;text-align:center;font-size:.9rem;}
+    .footer a{color:var(--white);}
+  </style>
+</head>
+
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">Bokamoso Consultants</a>
+      <ul class="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart <span class="cart-badge"></span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container">
+      <h1>Talk to us – we’re online, friendly and fast</h1>
+      <p>WhatsApp, call or e-mail. We reply in minutes, deliver in days, smile for years.</p>
+      <a href="tel:+27767910734" class="btn">Call 076 791 0734</a>
+      <a href="https://wa.me/27767910734" class="btn whatsapp-btn">WhatsApp us</a>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT GRID ================= -->
+  <section class="contact-grid">
+    <!-- === QUICK CONTACT === -->
+    <div class="contact-card">
+      <h2>Quick contact</h2>
+      <p><strong>Email:</strong><br><a href="mailto:info@bokamosoconsultants.co.za">info@bokamosoconsultants.co.za</a></p>
+      <p><strong>Call / WhatsApp:</strong><br>
+        <a href="tel:+27767910734" class="cta-btn">076 791 0734</a><br>
+        <a href="tel:+27610924423" class="cta-btn">061 092 4423</a>
+      </p>
+      <p><strong>Operating hours:</strong><br>Mon – Fri: 08:00 – 17:00<br>Sat: 09:00 – 13:00</p>
+      <p><strong>Response time:</strong><br>WhatsApp & calls: < 5 min<br>Emails: < 1 hour during business hours</p>
+    </div>
+
+    <!-- === FORM === -->
+    <div class="contact-card">
+      <h2>Send us a message</h2>
+      <!-- Netlify-form (works instantly on Afrihost + Netlify DNS) -->
+      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+        <input type="hidden" name="bot-field">
+        <label>Name *</label>
+        <input type="text" name="name" placeholder="Your full name" required>
+        <label>Email *</label>
+        <input type="email" name="email" placeholder="you@example.com" required>
+        <label>Phone *</label>
+        <input type="tel" name="phone" placeholder="081 234 5678" required>
+        <label>Service interested in</label>
+        <select name="service">
+          <option value="">-- choose --</option>
+          <option>CK Registration</option>
+          <option>Tax Clearance</option>
+          <option>B-BBEE Certificate</option>
+          <option>CSD Registration</option>
+          <option>CIDB Registration</option>
+          <option>Logo / Branding</option>
+          <option>Website</option>
+          <option>Business Plan</option>
+          <option>Other</option>
+        </select>
+        <label>Message *</label>
+        <textarea name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+        <input type="submit" value="Send message">
+      </form>
+      <!-- Fallback: if you DON'T use Netlify, replace action with https://formspree.io/f/your-form-id -->
+    </div>
+  </section>
+
+  <!-- ================= LONG COPY ================= -->
+  <section class="section long-copy">
+    <h2>Still scrolling? Awesome – let’s chat.</h2>
+    <p>
+      We’re not a fancy Sandton consultancy with marble floors and billable hours.
+      We’re a WhatsApp-first, coffee-fuelled, slippers-on team that happens to love paperwork.
+      Based nowhere and everywhere, we work from kitchens, coffee shops and couches across South Africa.
+      Our “office” is your phone.
+    </p>
+    <h2>What happens when you message us?</h2>
+    <ul>
+      <li><strong>Under 5 minutes:</strong> A real human (not a bot named “Botiso”) replies with a friendly voice-note or text.</li>
+      <li><strong>Under 30 minutes:</strong> We send a free, no-obligation quote with exact prices and timelines.</li>
+      <li><strong>Under 1 hour:</strong> If you’re happy, we send a secure payment link. Pay with card, Instant EFT or SnapScan.</li>
+      <li><strong>Day 1:</strong> We start your paperwork while you binge Netflix.</li>
+      <li><strong>Day 3-5:</strong> We deliver everything to your inbox and follow up to make sure you’re smiling.</li>
+    </ul>
+    <h2>We speak every language you do</h2>
+    <p>
+      English, Afrikaans, isiZulu, Sesotho, Setswana, Sepedi, Xitsonga – try us.
+      If we don’t know a word, we use Google Translate and a smile.
+    </p>
+    <h2>We’re night-owls and early-birds</h2>
+    <p>
+      Official hours are 08:00-17:00, but you’ll often find us replying at 21:47 because someone’s tender closes tomorrow.
+      We don’t switch off – we switch to silent mode.
+    </p>
+    <h2>Free stuff you get just for asking</h2>
+    <ul>
+      <li>Free quotation (obviously).</li>
+      <li>Free checklist of what you still need to do after we deliver.</li>
+      <li>Free annual-reminder WhatsApp when CIPC returns are due.</li>
+      <li>Free meme reactions to keep your spirits high.</li>
+    </ul>
+    <h2>Random facts that make us smile</h2>
+    <ul>
+      <li>We’ve helped 3 500+ businesses in every province – even the ones without Wimpy.</li>
+      <li>Our fastest registration was 18 hours (thank you, CIPC night-shift).</li>
+      <li>We once registered a company for a client in a taxi using mobile data.</li>
+      <li>Our most creative company name so far: “Soweto Sausage Sovereign” (yes, it’s real).</li>
+      <li>We’ve never lost a client to boredom – we reply with GIFs when appropriate.</li>
+    </ul>
+    <h2>Ready to chat?</h2>
+    <p>
+      Hit the buttons above, drop us a message, or shout “Hey Bokamoso!” into the WhatsApp void.
+      We’ll shout back – and we’ll bring coffee emojis.
+    </p>
+  </section>
+
+  <!-- ================= CTA BAND ================= -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready to level-up?</h2>
+      <p>Delivery in 3-5 days or your money back. No cap.</p>
+      <a href="services.html" class="btn">Browse services</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Bokamoso Consultants – South Africa’s friendliest online company.</p>
+    </div>
+  </footer>
+
+  <script>
+    // cart badge
+    const CART_KEY = 'bc_cart';
+    window.bcCart = {
+      get: ()=> JSON.parse(localStorage.getItem(CART_KEY)||'[]'),
+      updateBadge(){
+        const total = this.get().reduce((s,i)=>s+i.qty,0);
+        document.querySelectorAll('.cart-badge').forEach(b=>b.textContent=total||'');
+      }
+    };
+    document.addEventListener('DOMContentLoaded',()=>bcCart.updateBadge());
+    // year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
